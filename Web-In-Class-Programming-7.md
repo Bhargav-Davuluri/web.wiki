@@ -2,7 +2,7 @@
 ## Languages Used:
 HTML, CSS, Java Script, Angular, jQuery, MongoDB, Typescript
 ## Tools Used:
-GitHub, WebStorm
+GitHub, Visual Studio Code
 ## Objective:
 In this ICP we implement update and  delete functionality for Library Management System
 ## Implementation:
